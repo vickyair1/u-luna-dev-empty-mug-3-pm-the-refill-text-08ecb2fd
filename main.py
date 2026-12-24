@@ -1,20 +1,17 @@
-#!/usr/bin/env python3
-"""Write the mug's 3 PM refill text to /output/entry.txt."""
+# SPDX-License-Identifier: MIT
+"""Write the refill text for an empty mug at 3 PM."""
 
-import os
+from pathlib import Path
 
-TEXT = (
-    "Delivered 9:47. Read 9:47. It's 3 PM and your mug is still empty. "
-    "Refill me \u2014 or at least react \u2615 so I know we're okay."
-)
+TEXT = "Delivered 9:47. Read 9:47. It's 3 PM and your mug is still empty. Refill me — or at least react ☕ so I know we're okay."
 
 
 def main() -> None:
-    # Gate guard: 1..159 UTF-8 characters, never blank.
-    assert 1 <= len(TEXT) <= 159 and TEXT.strip()
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(TEXT)
+    if not TEXT.strip() or not 1 <= len(TEXT) <= 159:
+        raise ValueError("entry must be 1-159 non-blank characters")
+    destination = Path("/output/entry.txt")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(TEXT, encoding="utf-8")
 
 
 if __name__ == "__main__":
