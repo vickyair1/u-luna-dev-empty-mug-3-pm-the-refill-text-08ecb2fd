@@ -1,8 +1,8 @@
 # Delivered 9:47, Read 9:47
 
-[![Competition](https://make.fun/badge/competition/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
-[![Rank](https://make.fun/badge/rank/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
-[![Reward](https://make.fun/badge/reward/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
+[![make.fun · u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
+[![rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/vickyair1/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/rank.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/leaderboard)
+[![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/vickyair1/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/reward.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
 
 A text from an empty mug at 3 PM, asking for a refill.
 
